@@ -146,6 +146,5 @@ def ejercicio11():
     print("Comisión por valor de venta:", pago_porcentaje)
     print("---------------------------")
     print("SALARIO TOTAL A PAGAR:", salario_total)
-
-# Ejecutamos la función
+    
 ejercicio11()
